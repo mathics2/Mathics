@@ -6,11 +6,11 @@
   <meta name="theme-color" content="#ffffff">
 
   <!-- SEO & Site Name Tags for "Mathics2" -->
-  <title>Mathics2</title>
+  <title>Mathics2 — Interactive Maths & Physics Learning (CBSE & Kerala)</title>
   <meta name="description" content="Mathics2 (Mathics 2) is an interactive Maths and Physics learning platform by Yaseen for Classes 6–10 (CBSE / NCERT & Kerala State Syllabus) with step-by-step lessons, quizzes, formula vault, and Muggy AI.">
   <meta name="keywords" content="Mathics2, Mathics 2, mathics2 github, CBSE maths, Kerala syllabus maths, physics portal, Yaseen">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://mathics2.github.io/Mathics/">
+  <link rel="canonical" href="https://mathics2.github.io/">
 
   <!-- Open Graph / Social Sharing -->
   <meta property="og:site_name" content="Mathics2">
@@ -25,7 +25,7 @@
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "Mathics2",
-    "alternateName": ["Mathics 2", "Mathics"],
+    "alternateName": ["Mathics 2", "Mathics2 Portal"],
     "url": "https://mathics2.github.io/"
   }
   </script>
@@ -515,7 +515,7 @@
     <button type="button" class="dock-btn primary-dock" id="dockMuggyBtn" data-action="toggle-mentor">🤖 Muggy AI</button>
   </nav>
 
-  <footer class="footer">Mathics · Original practice content · Progress is stored only in this browser</footer>
+  <footer class="footer">Mathics2 · Original practice content · Progress is stored only in this browser</footer>
   <script>
     const SYLLABUS_DATA = {
       cbse: {
@@ -2602,7 +2602,7 @@
         dockFormula: '📐 Formula Vault',
         dockHome: '🏠 Home',
         dockMuggy: '🤖 Muggy AI',
-        brandPhysics: 'Mathics',
+        brandPhysics: 'Mathics2',
         badgeConcept: 'Concept',
         badgeQuiz: 'Quiz',
         badgePractical: 'Practical',
@@ -2683,7 +2683,7 @@
         dockFormula: '📐 സൂത്രവാക്യ ശേഖരം',
         dockHome: '🏠 ഹോം',
         dockMuggy: '🤖 മഗ്ഗി AI',
-        brandPhysics: 'Mathics',
+        brandPhysics: 'Mathics2',
         badgeConcept: 'ആശയം',
         badgeQuiz: 'ക്വിസ്',
         badgePractical: 'പ്രായോഗികം',
@@ -3440,7 +3440,7 @@
       }
       const isPhy = activePortal() === 'physics';
       const brandEl = document.querySelector('.brand span:last-child');
-      if (brandEl) brandEl.textContent = 'Mathics';
+      if (brandEl) brandEl.textContent = 'Mathics2';
       setTxt('menuMathPortal', tr('mathPortalLabel'));
       setTxt('menuPhysicsPortal', tr('physicsPortalLabel'));
       setTxt('menuMathTag', isPhy ? 'Open' : 'Active ✓');
@@ -3477,8 +3477,8 @@
       const accounts = Object.values(store.users);
       const isSignup = state.authMode === 'signup';
       return `<section class="auth-wrap">
-        <div class="eyebrow">Mathics Account</div>
-        <h1>${isSignup ? 'Create your profile' : 'Sign in to Mathics'}</h1>
+        <div class="eyebrow">Mathics2 Account</div>
+        <h1>${isSignup ? 'Create your profile' : 'Sign in to Mathics2'}</h1>
         <p>${isSignup ? 'Set up a learner profile with your own password. Progress is saved locally in this browser.' : 'Enter your username and password to continue your lessons, or switch to Create account.'}</p>
         <div class="auth-tabs" role="tablist">
           <button type="button" class="auth-tab ${!isSignup ? 'active' : ''}" data-action="auth-tab" data-mode="signin">Sign in</button>
