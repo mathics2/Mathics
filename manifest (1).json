@@ -1,0 +1,15 @@
+{
+  "name": "Mathics2",
+  "short_name": "Mathics2",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "https://mathics2.github.io/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
